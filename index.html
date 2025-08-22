@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ganesh — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="fade-in">
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <h1>Ganesh Thelluri</h1>
+        <p class="tagline" id="typing"></p>
+      </div>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button id="mobileMenuBtn" aria-label="Open menu" class="mobile-menu-btn">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="panel">
+      <div class="panel-inner">
+        <div class="about-text">
+          <h2>About Me</h2>
+          <p>"Hi, I'm Ganesh — a passionate tech enthusiast and problem-solver, building innovative web, mobile, and AI-powered solutions that make life smarter and easier."</p>
+        </div>
+        <div class="about-photo">
+          <img src="Ganesh.jpg" alt="Ganesh photo" class="profile-pic" />
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="panel">
+      <div class="panel-inner" style="align-items: flex-start;">
+        <h2 style="display: inline-block; margin-right: 32px; vertical-align: middle;">My Projects</h2>
+  <span style="display: inline-block; color: #38bdf8; font-size: 1.1rem; vertical-align: middle; margin-top: 12px;">See the magic—click a project card for the complete experience!</span>
+        <div class="project-container" id="projectContainer">
+          <a href="https://github.com/neelakhant/Real_time_contactless_heartrate_estimation_using_facial_video_analysis" target="_blank" class="project-link">
+            <article class="project-card left">
+              <img src="project1.jpg" alt="Heart rate estimation" />
+              <div class="project-meta">
+                <h3>Contactless Heart Rate Estimation</h3>
+                <p class="short">Real-time pulse estimation from facial video using OpenCV & signal processing.</p>
+              </div>
+            </article>
+          </a>
+          
+          <a href="#" target="_blank" class="project-link">
+            <article class="project-card right">
+              <img src="project2.jpg" alt="Sign language recognition" />
+              <div class="project-meta">
+                <h3>Sign-Sense (Sign Language Recognition)</h3>
+                <p class="short">Real-time detection and translation of sign gestures with high accuracy.</p>
+              </div>
+            </article>
+          </a>
+
+          <a href="https://github.com/GaneshTelluri/Wether-app" target="_blank" class="project-link">
+            <article class="project-card left">
+              <img src="project3.jpg" alt="Weather app" />
+              <div class="project-meta">
+                <h3>WeatherApp</h3>
+                <p class="short">Sleek, real-time weather app with dynamic visuals and animations.</p>
+              </div>
+            </article>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="panel">
+      <div class="panel-inner">
+        <h2>Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-item">Java</div>
+            <div class="skill-item">AI</div>
+            <div class="skill-item">Python</div>
+            <div class="skill-item">JavaScript</div>
+            <div class="skill-item">HTML & CSS</div>
+            <div class="skill-item">SQL</div>
+            <div class="skill-item">React</div>
+            <div class="skill-item">Spring Boot</div>
+            <div class="skill-item">OpenCV</div>
+            <div class="skill-item">TensorFlow</div>
+            <div class="skill-item">Git & GitHub</div>
+            <div class="skill-item">MsWord & MsExcel</div>
+            <div class="skill-item">VsCode</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <div class="panel-inner">
+        <h2>Contact</h2>
+        <form action="https://formspree.io/f/your-formspree-id" method="POST" class="contact-form">
+          <label><span>Name</span><input name="name" required /></label>
+          <label><span>Email</span><input name="email" type="email" required /></label>
+          <label><span>Message</span><textarea name="message" rows="5" required></textarea></label>
+          <button class="btn-primary" type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      <a href="https://www.linkedin.com/in/ganesh-telluri-6baa64326/" target="_blank">LinkedIn</a> |
+      <a href="mailto:telluriganesh9@gmail.com">Email</a>
+    </p>
+    <p>&copy; 2025 Ganesh. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
